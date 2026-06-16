@@ -9,6 +9,5 @@
     "@aws-sdk/lib-dynamodb": "^3.600.0",
     "@aws-sdk/client-dynamodb": "^3.600.0",
     "@aws-sdk/client-lambda": "^3.600.0",
-    "sharp": "^0.33.4"
   }
 }
